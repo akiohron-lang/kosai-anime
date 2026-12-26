@@ -38,8 +38,8 @@
 ### Как проверить файл самому
 
 1. **Хеш файла.** Он должен совпасть с SHA-256 из описания релиза.
-   Windows (PowerShell): `Get-FileHash KosaiAnime-1.4.0.apk`
-   macOS / Linux: `shasum -a 256 KosaiAnime-1.4.0.apk`
+   Windows (PowerShell): `Get-FileHash KosaiAnime-1.4.1.apk`
+   macOS / Linux: `shasum -a 256 KosaiAnime-1.4.1.apk`
 2. **Подпись.** Отпечаток сертификата (SHA-256) у всех версий один:
 
    ```
@@ -53,7 +53,7 @@
    45:B4:82:6B:A8:8F:F5:2D:74:11:F5:22:6B:4A:01:CA:DB:2A:38:5E:7C:4B:13:2F:8D:AF:C2:F9:5E:FD:AC:15
    ```
 
-   На компьютере: `apksigner verify --print-certs KosaiAnime-1.4.0.apk`.
+   На компьютере: `apksigner verify --print-certs KosaiAnime-1.4.1.apk`.
 3. **VirusTotal.** Отчёт по ссылке из релиза, или загрузи файл сам на [virustotal.com](https://www.virustotal.com).
 
 ## Какие данные и куда уходят
